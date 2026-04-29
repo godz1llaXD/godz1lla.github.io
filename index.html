@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Raman - Cybersecurity Student Portfolio">
+    <title>Raman | Cybersecurity Portfolio</title>
+    <link rel="icon" type="image/png" href="assets/hacker.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Animation Elements -->
+    <canvas class="matrix-bg" id="matrix-canvas"></canvas>
+    <div class="glow-orb top-left"></div>
+    <div class="glow-orb bottom-right"></div>
+
+    <!-- Floating Tech Elements -->
+    <div class="tech-block tech-1">01101011 01100101</div>
+    <div class="tech-block tech-2">root@system:~$</div>
+    <div class="tech-block tech-3">sys.config.load()</div>
+    <div class="tech-block tech-4">ACCESS GRANTED</div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <a href="#" class="logo">
+            <span class="glitch-text" data-text="RAMAN">RAMAN</span>
+            <span class="cursor-blink">_</span>
+        </a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="theme-toggle" id="theme-button">
+            <i class='bx bx-sun'></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="home" id="home">
+        <div class="home-content" data-aos="fade-right">
+            <h3>print("Hello, World!")</h3>
+            <h1>I'm <span class="highlight">Raman</span></h1>
+            <h3>And I'm a <span class="multiple-text"></span></h3>
+            <p>
+                B.Tech student specializing in Cybersecurity. Passionate about securing networks,
+                finding vulnerabilities, and building robust systems. Ready to tackle the next
+                generation of cyber threats.
+            </p>
+            <div class="social-media">
+                <a href="https://github.com/godz1llaXD" target="_blank"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/raman-pathak-549b3a249" target="_blank"><i
+                        class='bx bxl-linkedin'></i></a>
+            </div>
+            <div class="btn-group">
+                <a href="#contact" class="btn">Establish Connection <i class='bx bx-check-shield'></i></a>
+                <a href="assets/Raman_resume_tcs.pdf" class="btn" download>View CV <i class='bx bx-download'></i></a>
+            </div>
+        </div>
+        <div class="home-img" data-aos="fade-left">
+            <div class="hacker-container">
+                <img src="assets/hacker.png" alt="Hacker Avatar" class="hacker-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img" data-aos="fade-right">
+            <div class="img-box">
+                <i class='bx bx-terminal terminal-icon'></i>
+                <div class="code-snippet">
+                    <p><span class="keyword">user</span>@<span class="host">kali</span>:~$ whoami</p>
+                    <p class="output">Godz1lla</p>
+                    <p><span class="keyword">user</span>@<span class="host">kali</span>:~$ cat info.txt</p>
+                    <p class="output">Pursuing B.Tech in Cybersecurity.</p>
+                </div>
+            </div>
+        </div>
+        <div class="about-content" data-aos="fade-left">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Analyzing systems & breaking codes.</h3>
+            <p>
+                Cybersecurity-focused Computer Science student with hands-on exposure to threat detection,
+                applied cryptography, and security-oriented development.Experience with Python, SQL, and machine
+                learning,
+                with a growing focus on security analytics and system-level thinking.
+            <p>
+                Developing expertise in vulnerability assessment, network security, and adversarial
+                approaches through structured training and practical work.Interested in analyzing attack surfaces and
+                strengthening system security.
+            </p>
+            <p>
+                When I'm not studying for my degree, I spend my time participating in CTF (Capture The Flag)
+                competitions, exploring bug bounties, and writing scripts to automate security tasks.
+            </p>
+            <a href="#projects" class="btn">View My Arsenal</a>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h2 class="heading" data-aos="fade-up">Technical <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skills-box" data-aos="fade-up" data-aos-delay="100">
+                <i class='bx bx-lock-alt'></i>
+                <h3>Security & Analysis</h3>
+                <p>Web Application Security, Vulnerability Assessment, Cryptography Fundamentals, Network Traffic
+                    Analysis, OWASP Top 10</p>
+            </div>
+
+            <div class="skills-box" data-aos="fade-up" data-aos-delay="200">
+                <i class='bx bx-network-chart'></i>
+                <h3>Network & Systems</h3>
+                <p>TCP/IP, DNS, HTTP/S, Linux, Windows, Packet Analysis (Wireshark), IDS Concepts</p>
+            </div>
+
+            <div class="skills-box" data-aos="fade-up" data-aos-delay="300">
+                <i class='bx bxl-python'></i>
+                <h3>Tooling & Scripting</h3>
+                <p>Python, SQL, Bash, Burp Suite, Nmap, Wireshark, Metasploit</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications" id="certifications">
+        <h2 class="heading" data-aos="fade-up">My <span>Certifications</span></h2>
+
+        <div class="skills-container">
+            <div class="skills-box" data-aos="zoom-in" data-aos-delay="100">
+                <i class='bx bxl-google'></i>
+                <h3>Google Cybersecurity Professional Certificate</h3>
+                <p>Offered by Coursera. Validates job-ready skills in cybersecurity, including network security, Linux,
+                    Python, and SIEM tools.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2 class="heading" data-aos="fade-up">Latest <span>Projects</span></h2>
+
+        <div class="projects-container">
+            <!-- Project 1 -->
+            <div class="project-box" data-aos="fade-up" data-aos-delay="100">
+                <img src="assets/Landing UI.png" alt="Phishing Link Detector" id="proj-img-1">
+                <div class="project-layer">
+                    <h4>VulnScanner</h4>
+                    <p>an interpretable machine learning system to detect phishing URLs using engineered lexical and
+                        structural features, delivering real-time predictions with a lightweight web interface.</p>
+                    <a href="https://phishing-link-detection.streamlit.app/"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-box" data-aos="fade-up" data-aos-delay="200">
+                <img src="assets/landing_page.png" alt="Secure File Encryption" id="proj-img-2">
+                <div class="project-layer">
+                    <h4>Crypt-Lock</h4>
+                    <p>AES-256–based secure text encryption tool with authenticated encryption (GCM), password-based key
+                        derivation, and a stateless user interface built in Python.</p>
+                    <a href="https://github.com/godz1llaXD/aes-encryption-tool"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading" data-aos="fade-up">Secure <span>Comms</span></h2>
+
+        <form action="https://api.web3forms.com/submit" method="POST" data-aos="fade-up">
+            <!-- Replace YOUR_ACCESS_KEY_HERE with the key from web3forms.com -->
+            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+
+            <div class="input-box">
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-box">
+                <input type="text" name="phone" placeholder="Mobile Number">
+                <input type="text" name="subject" placeholder="Subject">
+            </div>
+            <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by Raman | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- Typed.js for typing animation -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- AOS Animation Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            offset: 150,
+            once: false,
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
